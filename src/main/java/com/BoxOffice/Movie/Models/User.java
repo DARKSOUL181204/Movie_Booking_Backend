@@ -14,7 +14,6 @@ import java.util.List;
 @Getter
 @Setter
 @RequiredArgsConstructor
-@NoArgsConstructor
 public class User {
 
     @Id
@@ -22,7 +21,6 @@ public class User {
     private Long id;
 
     private String name;
-
     private String email;
     private String password;
 

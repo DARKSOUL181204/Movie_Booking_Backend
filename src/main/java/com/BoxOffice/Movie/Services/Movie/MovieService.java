@@ -87,8 +87,8 @@ public class MovieService implements IMovieService{
     }
 
     @Override
-    public Movie getMovieByExactTitle(String title) {
-        Movie movie =  movieRepository.findMovieByExactTitle(title);
+    public Movie getMovieByTitle(String title) {
+        Movie movie =  movieRepository.findMovieByTitle(title);
         if(movie == null){
             throw new ResourceNotFoundException("Movie title does not exist !!");
         }

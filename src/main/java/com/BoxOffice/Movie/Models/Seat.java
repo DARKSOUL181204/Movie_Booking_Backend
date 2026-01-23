@@ -14,7 +14,6 @@ import java.math.BigDecimal;
 @Getter
 @Setter
 @RequiredArgsConstructor
-@NoArgsConstructor
 public class Seat {
 
     @Id

@@ -10,7 +10,7 @@ import java.util.List;
 @Repository
 public interface MovieRepository extends JpaRepository<Movie,Long> {
 
-    Movie findMovieByExactTitle(String title);
+    Movie findMovieByTitle(String title);
     List<Movie> findByTitleContainingIgnoreCase(String keyword);
     List<Movie> getMoviesByGenre(String genre);
 

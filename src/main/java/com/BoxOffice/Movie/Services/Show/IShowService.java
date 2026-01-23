@@ -13,7 +13,7 @@ public interface IShowService {
     void deleteShow(Long id);
 
     List<Show> getShowsByMovieId(Long movieId);
-    List<Show> getShowsByDate(LocalDate date);
+    List<Show> getShowsByStartTime(LocalDate startTime);
     List<Show> getShowsByHallId(Long hallId);
     List<Show> getActiveShowsByMovieId(Long movieId);
 }

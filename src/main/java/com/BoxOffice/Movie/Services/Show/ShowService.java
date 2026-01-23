@@ -38,9 +38,8 @@ public class ShowService implements IShowService{
     }
 
     @Override
-    public List<Show> getShowsByDate(LocalDate date) {
-
-        return showRepository.getShowsByDate(date);
+    public List<Show> getShowsByStartTime(LocalDate startTime) {
+        return showRepository.getShowsByStartTime(startTime);
     }
 
     @Override

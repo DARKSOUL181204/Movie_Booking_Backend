@@ -16,7 +16,7 @@ public interface IMovieService {
     void deleteMovieById(Long id);
     Movie getMovieById(Long id);
 
-    Movie getMovieByExactTitle(String title);
+    Movie getMovieByTitle(String title);
     List<Movie> getMovieByKeyword(String keyword);
     List<Movie> getMoviesByGenre(String genre);
     List<Show> getShowTimeByMovieId(Long id);

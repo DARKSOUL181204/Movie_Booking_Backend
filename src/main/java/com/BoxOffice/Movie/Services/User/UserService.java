@@ -10,6 +10,7 @@ import com.BoxOffice.Movie.Requests.User.UpdateUserRequest;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 
+import java.util.ArrayList;
 import java.util.List;
 
 @Service
@@ -59,11 +60,11 @@ public class UserService implements IUserService {
     }
 
     @Override
-    public List<Booking> FindUserBookingById(Long id) {
-        User user = findUserById(id);
+    public List<Booking> FindUserBookingById(Long userId) {
+        User user = findUserById(userId);
         List<Booking> bookings = user.getBookings();
-        if (bookings.isEmpty()){
-            throw new ResourceNotFoundException("No Booking done by : " + user);
+        if (bookings == null) {
+            return new ArrayList<>();
         }
         return bookings;
     }

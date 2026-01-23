@@ -13,15 +13,14 @@ import java.util.List;
 @Entity
 @Getter
 @Setter
+@Table(name = "movie_shows")
 @RequiredArgsConstructor
-@NoArgsConstructor
 public class Show {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
     private LocalDateTime startTime ;
-
 
     // these also
     @ManyToOne

@@ -12,7 +12,7 @@ public interface IUserService {
     User findUserById(Long id);
     User updateUser(UpdateUserRequest request, Long id);
     void deleteUserById(Long id);
-    List<Booking> FindUserBookingById(Long id);
+    List<Booking> FindUserBookingById(Long userId);
     User getUserByEmail(String email);
 }
 

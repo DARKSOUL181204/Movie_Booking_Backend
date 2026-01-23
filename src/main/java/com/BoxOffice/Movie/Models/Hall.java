@@ -13,7 +13,6 @@ import java.util.List;
 @Getter
 @Setter
 @RequiredArgsConstructor
-@NoArgsConstructor
 public class Hall {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
@@ -21,10 +20,16 @@ public class Hall {
 
     private String name ;
 
+    private Integer totalCapacity;
+
     @OneToMany
     private List<Seat> seats;
 
     @OneToMany(mappedBy = "hall", cascade = CascadeType.ALL)
     private List<Show> shows;
+
+    public void updateCapacity() {
+        this.totalCapacity = (seats != null) ? seats.size() : 0;
+    }
 
 }
